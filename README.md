@@ -39,6 +39,8 @@ To use Karen GPT, you need an API key from OpenAI. This key allows the applicati
 
 ## Hosting on GitHub Pages (Optional)
 
+> **This repository is published at <https://hmarquardt.github.io/karengpt/>.** The former custom domain (`karengpt.site`) was intentionally retired on 2026-12-05 and is no longer configured for this GitHub Pages site; do not add it back unless the domain is registered and verified again.
+
 You can host this application for free on GitHub Pages:
 
 1.  **Create a GitHub Repository:** Create a new public repository on GitHub.
